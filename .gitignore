@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+db.php
+test_db.php
+test_r.php
